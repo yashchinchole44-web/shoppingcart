@@ -1,6 +1,6 @@
 const expreess = require("express");
 const router = expreess.Router();
-// const { registerUser, loginUser, logoutUser } = require("./../controller/authController");
+const { registerUser, loginUser, logoutUser } = require("./../controller/authController");
 
 
 router.post("/register",(req,res)=>{
@@ -12,3 +12,5 @@ router.post("/login",(req,res)=>{
 router.post("/user",(req,res)=>{
     res.send("user route is working");
 });
+
+module.exports = router;
